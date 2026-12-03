@@ -1,6 +1,6 @@
 # Daniel Skretteberg
 
-Junior Software Consultant based in Norway. I work mostly with Java, sql, kubernetes, linux, python, bash, cloud and AI and specifically inside Telecom and BRM.
+Junior Software Consultant based in Norway. I work mostly with Java, SQL, Kubernetes, Linux, Python, Bash, cloud, and AI — specializing in Telecom and BRM.
 
 - 💼 Currently at: Oracle
 - 🎓 Bachelor i IT og informasjonssystemer
