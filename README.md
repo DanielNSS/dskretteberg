@@ -4,5 +4,4 @@ Junior Software Consultant based in Norway. I work mostly with Java, SQL, Kubern
 
 - 💼 Currently at: Oracle
 - 🎓 Bachelor i IT og informasjonssystemer
-- 🧰 Tidligere: IT-support hos Bosch
 - 🔗 LinkedIn: https://www.linkedin.com/in/danielskretteberg
